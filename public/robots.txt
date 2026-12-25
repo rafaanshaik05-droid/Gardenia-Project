@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# AI agents: see /llms.txt for a Markdown index of this site.
