@@ -6,7 +6,8 @@ export type Lead = {
   name: string; email: string; interest: (typeof INTERESTS)[number]; consent: boolean;
 };
 
-const isProd = () => process.env.NODE_ENV === "production";
+/** Anything that is not clearly local development counts as live, so an unusual NODE_ENV can never switch demo mode on. */
+const isProd = () => process.env.NODE_ENV !== "development" && process.env.NODE_ENV !== "test";
 /** Never sign codes with a guessable key in production. */
 const secret = () => {
   const s = process.env.OTP_SECRET;

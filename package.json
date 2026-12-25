@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "build": "node build.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "@types/node": "22.10.7",

@@ -8,6 +8,8 @@ Upload `lifestyle-group-godaddy.zip` as it is. Don't unzip it first.
 4. Send one test through the welcome form and one through the invitation form. Check that both appear in Supabase.
 5. Publish when everything works, and connect your domain under Settings. Then change `NEXT_PUBLIC_SITE_URL` to your real address and deploy again.
 
+Don't add a `NODE_ENV` setting. The site always builds and runs in production mode.
+
 ## Settings for the live site
 
     NEXT_PUBLIC_SITE_URL=https://www.your-domain.com
